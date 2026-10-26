@@ -18,7 +18,7 @@ Hey, ready to begin your adventure with **PlayerGOV**? I heard that, "YES!", Gla
 ## Other Settings
 
 ### Messages
-
+Use the section of the config (Pictured below) to make changes to messages. (It supports Minecraft & chat formatting) 
 ```messages:
   prefix: "&7[&6PLAYERGOV&7]"
   nation-created: "&aNation &e%nation% &ahas been created!"
