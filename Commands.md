@@ -24,7 +24,7 @@ All commands can be executed using `/playergov` or the aliases `/pg`, `/gov`, `/
 
 | Permission | Description | Default |
 |---|---|---|
-| `playergov.*` | Administrative permissions for PlayerGov | Not specified |
+| `playergov.*` | All Administrative permissions for PlayerGov | OP |
 | `playergov.reload` | Reload the plugin configuration | OP |
 | `playergov.ncreate` | Create a nation | Everyone |
 | `playergov.ndisband` | Disband your nation | Everyone |
@@ -38,7 +38,7 @@ All commands can be executed using `/playergov` or the aliases `/pg`, `/gov`, `/
 | `PlayerGov.description.view` | View a nation's description | Everyone |
 | `PlayerGov.description.del` | Delete your nation's description | Everyone |
 | `PlayerGov.description.del.other` | Delete another nation's description | OP |
-| `PlayerGov.exemptFromBLockedNames` | Bypass blocked nation names | Disabled |
+| `PlayerGov.exemptFromBLockedNames` | Bypass blocked nation names | No one |
 | `PlayerGov.nationLimit.<Limit>` | Customize a player's nation limit | Everyone |
 
 ## Notes
