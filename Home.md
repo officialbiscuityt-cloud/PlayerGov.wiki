@@ -1,5 +1,3 @@
-# Home
-
 Thank you for choosing PlayerGOV! I am very excited to see what you create!
 
 This plugin was built for RPG and RP nerds (Like you!). It's features are designed to create an immersive experience for players. We also make efforts to make it easily configurable for server administrators and developers.
