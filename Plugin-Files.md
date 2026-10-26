@@ -1,50 +1,49 @@
 # Plugin Files
 Hey, ready to begin your adventure with **PlayerGOV**? I heard that, "YES!", Glad you're excited! Below you will find the configuration & other plugin files and a guide to help you with them!
 
-## Config.YML
 `# ===============================`
 `# PLAYERGOV`
 `# VER: 0.01`
-# Paper API: 26.2
-# TESTED_VERSIONS: 26.2
-# By: BiscuitPlays
+`# Paper API: 26.2`
+`# TESTED_VERSIONS: 26.2`
+`# By: BiscuitPlays`
 
-# Need Help? Join our discord: https://discord.gg/pwv4ps3DGd
-# ===============================
+`# Need Help? Join our discord: https://discord.gg/pwv4ps3DGd`
+`# ===============================`
 
-# ==Nation Admin Configuration==
+`# ==Nation Admin Configuration==`
 
-# Enable/Disable Vault Economy Features [FUTURE RELEASE]
-economyEnabled: true
+`# Enable/Disable Vault Economy Features [FUTURE RELEASE]`
+`economyEnabled: true`
 
-# (Not Case Sensitive)
-blockedNationNames:
-  - TestName1
+`# (Not Case Sensitive)`
+`blockedNationNames:`
+  `- TestName1`
 
-# Disband nations if a player has been permanently banned
-disbandAfterBan: false
+`# Disband nations if a player has been permanently banned`
+`disbandAfterBan: false`
 
-# Limit how many nations your players can have! Set -1 for unlimited!
-nationLimit: -1
+`# Limit how many nations your players can have! Set -1 for unlimited!`
+`nationLimit: -1`
 
 
-# ==Messages==
-# Configure Messages
-# %player% - Command executor or the "subject"
-# %nation% - The nation
-# %target% - Target of the command
+`# ==Messages==`
+`# Configure Messages`
+`# %player% - Command executor or the "subject"`
+`# %nation% - The nation`
+`# %target% - Target of the command`
 
-messages:
-  prefix: "&7[&6PLAYERGOV&7]"
-  nation-created: "&aNation &e%nation% &ahas been created!"
-  nation-disbanded: "&cNation &e%nation% &chas been disbanded!"
-  name-blocked: "&4The nation name %nation% is blocked on this server!"
-  nation-transferred: "&aNation &e%nation% &awas transferred by &e%player% &ato &e%target%"
-  unknown-nation: "&e%nation% &cdoes not exist!"
+`messages:`
+  `prefix: "&7[&6PLAYERGOV&7]"`
+  `nation-created: "&aNation &e%nation% &ahas been created!"`
+  `nation-disbanded: "&cNation &e%nation% &chas been disbanded!"`
+  `name-blocked: "&4The nation name %nation% is blocked on this server!"`
+  `nation-transferred: "&aNation &e%nation% &awas transferred by &e%player% &ato &e%target%"`
+  `unknown-nation: "&e%nation% &cdoes not exist!"`
 
-  unknown-player: "&cUnknown Player"
-  playerExceedsAllowedNations: "&cYou have too many nations! Please use /pg disband to remove one!"
-  targetPlayerExceedsAllowedNations: "&e%target% &chas too many nations! Nation was not transferred!"
+  `unknown-player: "&cUnknown Player"`
+  `playerExceedsAllowedNations: "&cYou have too many nations! Please use /pg disband to remove one!"`
+  `targetPlayerExceedsAllowedNations: "&e%target% &chas too many nations! Nation was not transferred!"`
 
-  setDescription: "&aDescription for &e%nation% &aset!"
-  deletedDescription: "&cDescription for &e%nation% &cdeleted"`
+  `setDescription: "&aDescription for &e%nation% &aset!"`
+  `deletedDescription: "&cDescription for &e%nation% &cdeleted"`
