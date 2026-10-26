@@ -1,4 +1,4 @@
-# PlayerGOV ReadME
+# Home
 
 Thank you for choosing PlayerGOV! I am very excited to see what you create!
 
