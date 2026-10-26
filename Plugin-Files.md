@@ -3,8 +3,8 @@ Hey, ready to begin your adventure with **PlayerGOV**? I heard that, "YES!", Gla
 
 ## Config.YML
 `# ===============================`
-# PLAYERGOV
-# VER: 0.01
+`# PLAYERGOV`
+`# VER: 0.01`
 # Paper API: 26.2
 # TESTED_VERSIONS: 26.2
 # By: BiscuitPlays
