@@ -1,52 +1,29 @@
-# PlayerGov Permissions
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1><span>Commands</span></h1><p><span>All commands can be executed using </span><code><span>/playergov</span></code><span> or the aliases </span><code><span>/pg</span></code><span>, </span><code><span>/gov</span></code><span>, </span><code><span>/nation</span></code><span>, and </span><code><span>/n</span></code><span>.</span></p><h2><span>Commands</span></h2>
+Command | Description | Permission
+-- | -- | --
+/pg reload | Reload the PlayerGov configuration | playergov.reload
+/pg create <name> | Create a nation | playergov.ncreate
+/pg list | List all created nations | playergov.list
+/pg disband <name> | Disband your nation | playergov.ndisband
+/pg disband <name> | Disband another player's nation | playergov.ndisband.other
+/pg info <name> | View your nation's information | playergov.info
+/pg info <name> | View another nation's information | playergov.info.other
+/pg transfer <nation> <player> | Transfer your nation's ownership | playergov.transfer
+/pg transfer <nation> <player> | Transfer another nation's ownership | playergov.transfer.other
+/pg description set <nation> <description> | Set your nation's description | playergov.description.set
+/pg description set <nation> <description> | Set another nation's description | playergov.description.set.other
+/pg description view <nation> | View a nation's description | playergov.description.view
+/pg description del <nation> | Delete your nation's description | playergov.description.del
+/pg description del <nation> | Delete another nation's description | playergov.description.del.other
+/pg member invite <nation> <player> | Invite a player to your nation | playergov.invite
+/pg member accept | Accept all pending nation invitations | playergov.member.accept
+/pg member deny | Deny a pending nation invitation | playergov.member.deny
+/pg member list <nation> | List members of a nation | playergov.member.list
+/pg member kick <nation> <player> | Kick a player from your nation | playergov.kick
+/pg member kick <nation> <player> | Kick a player from another nation's membership | playergov.adminkick
 
-PlayerGov uses permissions to control access to nation management commands and administrative features. Permissions can be assigned to players and groups using a permissions plugin such as LuckPerms.
-
-## Permission List
-
-| Permission | Description | Default |
-|---|---|---|
-| `playergov.*` | Administrative permissions for PlayerGov | Not specified |
-| `playergov.reload` | Allows reloading the PlayerGov configuration | OP |
-| `playergov.ncreate` | Allows creating a nation | Everyone |
-| `playergov.ndisband` | Allows disbanding your nation | Everyone |
-| `playergov.ndisband.other` | Allows disbanding another player's nation | OP |
-| `playergov.info` | Allows viewing nation information | Everyone |
-| `playergov.info.other` | Allows viewing another nation's information | OP |
-| `playergov.transfer` | Allows transferring your nation's ownership | Everyone |
-| `playergov.transfer.other` | Allows transferring another nation's ownership | OP |
-| `PlayerGov.description.set` | Allows setting your nation's description | Everyone |
-| `PlayerGov.description.set.other` | Allows setting another nation's description | OP |
-| `PlayerGov.description.view` | Allows viewing a nation's description | Everyone |
-| `PlayerGov.description.del` | Allows deleting your nation's description | Everyone |
-| `PlayerGov.description.del.other` | Allows deleting another nation's description | OP |
-| `PlayerGov.exemptFromBLockedNames` | Exempts players from blocked nation names | Nobody |
-| `PlayerGov.nationLimit.<Limit>` | Allows customizing a player's nation limit| Everyone |
-
-## Default Values
-
-| Default | Meaning |
-|---|---|
-| `Everyone` | Granted to everyone by default |
-| `Nobody` | Not granted to anyone by default |
-| `OP` | Granted to server operators by default |
-
-## LuckPerms Examples
-
-### Grant a permission to a player
-
-`/lp user <player> permission set playergov.ncreate true`
-
-### Deny a permission to a player
-
-`/lp user <player> permission set playergov.ncreate false`
-
-### Grant a permission to a group
-
-`/lp group admin permission set playergov.ndisband.other true`
-
-### Set a custom nation limit
-
-`/lp user <player> permission set PlayerGov.nationLimit.5 true`
-
-This example grants the numbered permission for a nation limit of 5, provided PlayerGov recognizes that permission.
+<h2><span>Notes</span></h2><ul><li><p><strong><span>Aliases:</span></strong><span> </span><code><span>/pg</span></code><span>, </span><code><span>/gov</span></code><span>, </span><code><span>/nation</span></code><span>, and </span><code><span>/n</span></code><span> can replace </span><code><span>/playergov</span></code><span>.</span></p></li><li><p><strong><span>OP:</span></strong><span> Permissions with an </span><code><span>op</span></code><span> default require operator status by default.</span></p></li><li><p><strong><span>Everyone:</span></strong><span> Permissions with a </span><code><span>true</span></code><span> default are available to all players by default.</span></p></li><li><p><strong><span>Custom nation limits:</span></strong><span> Replace </span><code><span>&lt;Limit&gt;</span></code><span> with a number, such as </span><code><span>playergov.nationLimit.5</span></code><span>.</span></p></li><li><p><strong><span>Invitations:</span></strong><span> </span><code><span>/pg member accept</span></code><span> accepts pending invitations, while </span><code><span>/pg member deny</span></code><span> denies invitations.</span></p></li><li><p><strong><span>Admin permissions:</span></strong><span> Permissions ending in </span><code><span>.other</span></code><span>, plus </span><code><span>playergov.admininvite</span></code><span>, </span><code><span>playergov.adminkick</span></code><span>, and </span><code><span>playergov.member.list</span></code><span>, are operator-default permissions.</span></p></li></ul></body></html><!--EndFragment-->
+</body>
+</html>
