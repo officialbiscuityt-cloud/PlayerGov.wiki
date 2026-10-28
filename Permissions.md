@@ -1,35 +1,35 @@
-```markdown
-# Commands
+# Permissions
 
-All commands can be executed using `/playergov` or the aliases `/pg`, `/gov`, `/nation`, and `/n`.
-
-## Commands
-
-| Command | Description | Permission |
+| Permission | Description | Default |
 |---|---|---|
-| `/pg reload` | Reload the PlayerGov configuration | `playergov.reload` |
-| `/pg create <name>` | Create a nation | `playergov.ncreate` |
-| `/pg list` | List all created nations | `playergov.list` |
-| `/pg disband <name>` | Disband your nation | `playergov.ndisband` |
-| `/pg disband <name>` | Disband another player's nation | `playergov.ndisband.other` |
-| `/pg info <name>` | View your nation's information | `playergov.info` |
-| `/pg info <name>` | View another nation's information | `playergov.info.other` |
-| `/pg transfer <nation> <player>` | Transfer your nation's ownership | `playergov.transfer` |
-| `/pg transfer <nation> <player>` | Transfer another nation's ownership | `playergov.transfer.other` |
-| `/pg description set <nation> <description>` | Set your nation's description | `playergov.description.set` |
-| `/pg description set <nation> <description>` | Set another nation's description | `playergov.description.set.other` |
-| `/pg description view <nation>` | View a nation's description | `playergov.description.view` |
-| `/pg description del <nation>` | Delete your nation's description | `playergov.description.del` |
-| `/pg description del <nation>` | Delete another nation's description | `playergov.description.del.other` |
-| `/pg member invite <nation> <player>` | Invite a player to your nation | `playergov.invite` |
-| `/pg member accept` | Accept all pending nation invitations | `playergov.member.accept` |
-| `/pg member deny` | Deny a pending nation invitation | `playergov.member.deny` |
-| `/pg member list <nation>` | List members of a nation | `playergov.member.list` |
-| `/pg member kick <nation> <player>` | Kick a player from your nation | `playergov.kick` |
-| `/pg member kick <nation> <player>` | Kick a player from another nation's membership | `playergov.adminkick` |
+| `playergov.*` | Admin permission for PlayerGov | OP |
+| `playergov.reload` | Reload the PlayerGov configuration | OP |
+| `playergov.ncreate` | Create a nation | Everyone |
+| `playergov.ndisband` | Disband your nation | Everyone |
+| `playergov.ndisband.other` | Disband another player's nation | OP |
+| `playergov.info` | View your nation's information | Everyone |
+| `playergov.info.other` | View another nation's information | OP |
+| `playergov.list` | List all created nations | OP |
+| `playergov.transfer` | Transfer your nation's ownership | Everyone |
+| `playergov.transfer.other` | Transfer another nation's ownership | OP |
+| `playergov.description.set` | Set your nation's description | Everyone |
+| `playergov.description.set.other` | Set another nation's description | OP |
+| `playergov.description.view` | View a nation's description | Everyone |
+| `playergov.description.del` | Delete your nation's description | Everyone |
+| `playergov.description.del.other` | Delete another nation's description | OP |
+| `playergov.invite` | Invite a player to your nation | Everyone |
+| `playergov.admininvite` | Invite a player to another nation's nation | OP |
+| `playergov.member.list` | List members of a nation | OP |
+| `playergov.kick` | Kick a player from your nation | Everyone |
+| `playergov.adminkick` | Kick a player from another nation's membership | OP |
+| `playergov.member.accept` | Accept pending nation invitations | Everyone |
+| `playergov.member.deny` | Deny pending nation invitations | Everyone |
+| `playergov.exemptFromBLockedNames` | Exempt from blocked nation names | Nobody |
+| `playergov.nationLimit.<Limit>` | Set a custom nation limit; replace `<Limit>` with a number, e.g. `playergov.nationLimit.5` | Everyone |
 
 ## Notes
 
-- **Aliases:** `/pg`, `/gov`, `/nation`, and `/n` can replace `/playergov`.
-- **OP:** Permissions with an `op` default require operator status by default.
-- **Everyone:** Permissions with a `true` default are available to all players
+- **OP:** Requires operator status by default.
+- **Everyone:** Available to all players by default.
+- **Nobody:** Not granted to anyone by default.
+- **Custom nation limits:** Replace `<Limit>` with a number, such as `playergov.nationLimit.5`.
