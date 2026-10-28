@@ -19,7 +19,9 @@ Hey, ready to begin your adventure with **PlayerGOV**? I heard that, "YES!", Gla
 
 ### Messages
 Use the section of the config (Pictured below) to make changes to messages. (It supports Minecraft "&" chat formatting) 
-```prefix: "&7[&6PLAYERGOV&7]"
+```
+messages:
+  prefix: "&7[&6PLAYERGOV&7]"
   nation-created: "&aNation &e%nation% &ahas been created!"
   nation-disbanded: "&cNation &e%nation% &chas been disbanded!"
   name-blocked: "&4The nation name %nation% is blocked on this server!"
