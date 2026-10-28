@@ -18,14 +18,19 @@ Hey, ready to begin your adventure with **PlayerGOV**? I heard that, "YES!", Gla
 ## Other Settings
 
 ### Messages
-Use the section of the config (Pictured below) to make changes to messages. (It supports Minecraft & chat formatting) 
-```messages:
-  prefix: "&7[&6PLAYERGOV&7]"
+Use the section of the config (Pictured below) to make changes to messages. (It supports Minecraft "&" chat formatting) 
+```prefix: "&7[&6PLAYERGOV&7]"
   nation-created: "&aNation &e%nation% &ahas been created!"
   nation-disbanded: "&cNation &e%nation% &chas been disbanded!"
   name-blocked: "&4The nation name %nation% is blocked on this server!"
   nation-transferred: "&aNation &e%nation% &awas transferred by &e%player% &ato &e%target%"
   unknown-nation: "&e%nation% &cdoes not exist!"
+
+  invite-success: "&e%target% &awas invited to &e%nation% &aby &e%player%&a!"
+  pending-invite: "&aYou were invited to join a nation! Use /pg member accept/deny!"
+  invite-accepted: "&aYou accepted an invite from &e%nation%&a!"
+  invite-denied: "&cYou denied an invite from &e%nation%&a!"
+  kick-success: "&e%target% &cwas kicked from &e%nation% &cby &e%player%&c!"
 
   unknown-player: "&cUnknown Player"
   playerExceedsAllowedNations: "&cYou have too many nations! Please use /pg disband to remove one!"
